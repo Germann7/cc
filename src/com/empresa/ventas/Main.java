@@ -6,5 +6,6 @@ public class Main {
         Venta v=new Venta();
         System.out.println("Total:"+v.calculoTotal(p,1));
         System.out.println("Total con descuento:"+v.caculoDescuento(p,1,0.21));
+        System.out.println("Total con descuento:"+v.calculoImpuesto(p,3,1.21));
     }
 }
